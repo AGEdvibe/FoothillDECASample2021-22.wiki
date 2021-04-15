@@ -1,1 +1,1 @@
-Welcome to the FoothillDECASample2021-22 wiki! This is a sample page.
+Welcome to the Foothill DECA notes repository for the 2021 to 2022 school year! Each month has meeting notes on their page! Please click there to access. This is a sample project only intended for my interview.
